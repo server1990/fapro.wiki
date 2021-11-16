@@ -104,7 +104,7 @@ List the parameter configuration and log message information supported by each p
 | -------------- | ------------ | ------------------------------------------------------ | ------------------------------------------------------- |
 | body           | string       | http body string                                       | "It works." |
 | fs_path        | string       | httpfs path string                                     | "apachefs " |
-| headers        | string array | http headers string                                    | ""  
+| headers        | string array | http header string                                    | ""  
 | server_version | string       | http server version string                             | "Apache"                                   
 | ssl            | bool         | need ssl to to execute commands? default:false         | false                                                                    
 
@@ -146,7 +146,7 @@ List the parameter configuration and log message information supported by each p
 | accounts | string array | user accounts, each account format: username:password | ["admin:123455"]
 | appname  | string       | smtp server name string                               | "ESMTP "
 | auth     | bool         | need authentication to execute commands?              | false     
-| banner   | string       | smtp architectures string                             | "Postfix (Ubuntu)"  
+| banner   | string       | smtp banner string                                    | "Postfix (Ubuntu)"  
 | hostname | string       | smtp hostname string                                  | "smtp.fapro.com"                                 
 | ssl      | bool         | need ssl to execute commands? default:false           | false    
 | timeout  | int          | smtp timeout value                                    | 3  
@@ -167,7 +167,7 @@ List the parameter configuration and log message information supported by each p
 | Name     | Type   | Description                                 | Example value |
 | -------- | ------ | ------------------------------------------- | ------------  |
 | password | string | login password string                       | "123456"
-| prompt   | string | telnet prompt string                       | "$ " 
+| prompt   | string | telnet prompt string                        | "$ " 
 | ssl      | bool   | need ssl to execute commands? default:false | false           
 
 
