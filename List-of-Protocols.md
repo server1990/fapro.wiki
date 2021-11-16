@@ -41,7 +41,7 @@ List the parameter configuration and log message information supported by each p
 | -------------- | ------------ | -------------------------------------------------------------- | ------------------------------------------------------- |
 | accounts       | string array | user accounts, each account format: username:password:home:uid | ["root:123455:/root:0", "user1:pass1234:/home/user1:1"] |
 | prompt         | string       | shell prompt string                                            | "$ "                                                    |
-| server_version | string       | ssh server version string                                      | "SSH-2.0-OpenSSH_7.4"                                   |
+| server_version | string       | ssh server version string                                      | "SSH-2.0-OpenSSH_7.4"                                   
 
 ## log messages
 | Message Name    | Description                  |
@@ -61,7 +61,7 @@ List the parameter configuration and log message information supported by each p
 | accounts    | string array | user accounts, each account format: username:password                            | ["admin:123456", "guest:guest"] |
 | sec_layer   | string       | security layer used by the server, supported value: "rdp", "credssp", "auto"     | "auto"                          |
 | auth        | boolean      | can anyone view auth info? only works for security layer is "rdp", default:false | false                           |
-| image       | string       | the image displayed when user login, relative to the "upload" folder.            | "rdp.jpg"                       |
+| image       | string       | the image displayed when user login, relative to the "upload" folder.            | "rdp.jpg"                       
 
 
 ## log message
@@ -86,7 +86,7 @@ List the parameter configuration and log message information supported by each p
 | server_version   | string       | mysql server version string                           | "5.7.9"  
 | system_variables | string array | mysql system variables                                | [ "datadir:/usr/local/var/mysql/" ]
 | table_name       | string       | mysql table name string                               | "users"  
-|
+
 
 ## log messages
 | Message Name       | Description                  |
@@ -96,7 +96,7 @@ List the parameter configuration and log message information supported by each p
 | login failed       | user login failure event     |
 | execute query      | user execution query event   |
 | close conn         | client close event           |
-|
+
 
 # HTTP
 ## parameters
@@ -106,7 +106,8 @@ List the parameter configuration and log message information supported by each p
 | fs_path        | string       | httpfs path string                                     | "apachefs " |
 | headers        | string array | http headers string                                    | ""  
 | server_version | string       | http server version string                             | "Apache"                                   
-| ssl            | bool         | need ssl to to execute commands? default:false         | false                                                                    |
+| ssl            | bool         | need ssl to to execute commands? default:false         | false                                                                    
+
 
 ## log messages
 | Message Name    | Description                  |
@@ -115,7 +116,7 @@ List the parameter configuration and log message information supported by each p
 | request         | user request event           |
 | client exit     | client exit event            |
 | close conn      | client close event           |
-|
+
 
 # IMAP
 ## parameters
@@ -125,7 +126,7 @@ List the parameter configuration and log message information supported by each p
 | allow_insecure_auth | bool         | allow insecure authentication?                        | false
 | server              | string       | imap server version string                            | "Dovecot"                                  
 | ssl                 | bool         | need ssl to execute commands?    default:false        | false    
-|
+
 
 ## log messages
 | Message Name       | Description                  |
@@ -136,7 +137,7 @@ List the parameter configuration and log message information supported by each p
 | imap command       | user execution command event |
 | close conn         | client close event           |
 | exit               | client exit event            |
-|
+
 
 # SMTP
 ## parameters
@@ -149,7 +150,7 @@ List the parameter configuration and log message information supported by each p
 | hostname | string       | smtp server name string                               | "smtp.fapro.com"                                 
 | ssl      | bool         | need ssl to execute commands? default:false           | false    
 | timeout  | int          | smtp timeout value                                    | 3  
-|
+
 
 ## log messages
 | Message Name       | Description                  |
@@ -159,7 +160,7 @@ List the parameter configuration and log message information supported by each p
 | login failed       | user login failure event     |
 | new mail           | user send mail event         |
 | close conn         | client close event           |
-|
+
 
 # Telnet
 ## parameters
@@ -168,7 +169,7 @@ List the parameter configuration and log message information supported by each p
 | password | string | login password string                       | "123456"
 | prompt   | string | telnet prompt string                       | "$ " 
 | ssl      | bool   | need ssl to execute commands? default:false | false           
-|
+
 
 ## log messages
 | Message Name       | Description                  |
@@ -178,4 +179,4 @@ List the parameter configuration and log message information supported by each p
 | ogin failed        | user login failure event     |
 | execute command    | user execution command even  |
 | close conn         | client close event           |
-|
+
