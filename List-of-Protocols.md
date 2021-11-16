@@ -82,10 +82,10 @@ List the parameter configuration and log message information supported by each p
 | Name             | Type         | Description                                           | Example value                                           |
 | ---------------- | ------------ | ----------------------------------------------------- | ------------------------------------------------------- |
 | accounts         | string array | user accounts, each account format: username:password | ["root:123455"]
-| db_name          | string       | database name string                            | "shop "  |
-| server_version   | string       | server version string                           | "5.7.9"  
-| system_variables | string array | system variables                                | [ "datadir:/usr/local/var/mysql/" ]
-| table_name       | string       | table name string                               | "users"  
+| db_name          | string       | database name string                                  | "shop "  |
+| server_version   | string       | server version string                                 | "5.7.9"  
+| system_variables | string array | system variables                                      | [ "datadir:/usr/local/var/mysql/" ]
+| table_name       | string       | table name string                                     | "users"  
 
 
 ## log messages
