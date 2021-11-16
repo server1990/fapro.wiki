@@ -147,7 +147,7 @@ List the parameter configuration and log message information supported by each p
 | appname  | string       | smtp server name string                               | "ESMTP "
 | auth     | bool         | need authentication to execute commands?              | false     
 | banner   | string       | smtp architectures string                             | "Postfix (Ubuntu)"  
-| hostname | string       | smtp server name string                               | "smtp.fapro.com"                                 
+| hostname | string       | smtp hostname string                                  | "smtp.fapro.com"                                 
 | ssl      | bool         | need ssl to execute commands? default:false           | false    
 | timeout  | int          | smtp timeout value                                    | 3  
 
