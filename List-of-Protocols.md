@@ -47,11 +47,11 @@ List the parameter configuration and log message information supported by each p
 | Message Name    | Description                  |
 | --------------- | ---------------------------- |
 | new conn        | new connection incomming     |
-| login success   | user login success event     |
-| login failed    | user login failure event     |
-| execute command | user execution command event |
-| client exit     | client exit event            |
-| handler error   | connection error event       |
+| login success   | user login success           |
+| login failed    | user login failure           |
+| execute command | user execution command       |
+| client exit     | client exit                  |
+| handler error   | connection error             |
 
 # RDP 
 ## parameters
@@ -69,43 +69,43 @@ List the parameter configuration and log message information supported by each p
 | Message Name          | Description                        |
 | --------------------- | ---------------------------------- |
 | new conn              | new connection incomming           |
-| login success         | user login success event           |
-| login failed          | user login failure event           |
+| login success         | user login success                 |
+| login failed          | user login failure                 |
 | credssp login success | successful login event for credssp |
 | credssp login failed  | failure  login event for credssp   |
-| execute command       | user execution command event       |
-| client exit           | client exit event                  |
-| handler error         | connection error event             |
+| execute command       | user execution command             |
+| client exit           | client exit                        |
+| handler error         | connection error                   |
 
 # MYSQL
 ## parameters
 | Name             | Type         | Description                                           | Example value                                           |
 | ---------------- | ------------ | ----------------------------------------------------- | ------------------------------------------------------- |
 | accounts         | string array | user accounts, each account format: username:password | ["root:123455"]
-| db_name          | string       | mysql database name string                            | "shop "  |
-| server_version   | string       | mysql server version string                           | "5.7.9"  
-| system_variables | string array | mysql system variables                                | [ "datadir:/usr/local/var/mysql/" ]
-| table_name       | string       | mysql table name string                               | "users"  
+| db_name          | string       | database name string                            | "shop "  |
+| server_version   | string       | server version string                           | "5.7.9"  
+| system_variables | string array | system variables                                | [ "datadir:/usr/local/var/mysql/" ]
+| table_name       | string       | table name string                               | "users"  
 
 
 ## log messages
 | Message Name       | Description                  |
 | -------------------| ---------------------------- |
 | new conn           | new connection incomming     |
-| login successfully | user login success event     |
-| login failed       | user login failure event     |
-| execute query      | user execution query event   |
-| close conn         | client close event           |
+| login successfully | user login success           |
+| login failed       | user login failure           |
+| execute query      | user execution query         |
+| close conn         | client close                 |
 
 
 # HTTP
 ## parameters
 | Name           | Type         | Description                                            | Example value                                           |
 | -------------- | ------------ | ------------------------------------------------------ | ------------------------------------------------------- |
-| body           | string       | http body string                                       | "It works." |
+| body           | string       | body string                                            | "It works." |
 | fs_path        | string       | httpfs path string                                     | "apachefs " |
-| headers        | string array | http header string                                    | ""  
-| server_version | string       | http server version string                             | "Apache"                                   
+| headers        | string array | header string                                          | ""  
+| server_version | string       | server version string                                  | "Apache"                                   
 | ssl            | bool         | need ssl to to execute commands? default:false         | false                                                                    
 
 
@@ -113,9 +113,9 @@ List the parameter configuration and log message information supported by each p
 | Message Name    | Description                  |
 | --------------- | ---------------------------- |
 | new conn        | new connection incomming     |
-| request         | user request event           |
-| client exit     | client exit event            |
-| close conn      | client close event           |
+| request         | user request                 |
+| client exit     | client exit                  |
+| close conn      | client close                 |
 
 
 # IMAP
@@ -124,7 +124,7 @@ List the parameter configuration and log message information supported by each p
 | ------------------- | ------------ | ----------------------------------------------------- | ------------------------------------------------------- |
 | accounts            | string array | user accounts, each account format: username:password | ["admin:123456","guest:guest"] |
 | allow_insecure_auth | bool         | allow insecure authentication?                        | false
-| server              | string       | imap server version string                            | "Dovecot"                                  
+| server              | string       | server version string                                 | "Dovecot"                                  
 | ssl                 | bool         | need ssl to execute commands?    default:false        | false    
 
 
@@ -132,11 +132,11 @@ List the parameter configuration and log message information supported by each p
 | Message Name       | Description                  |
 | -------------------| ---------------------------- |
 | new conn           | new connection incomming     |
-| user login ok      | user login success event     |
-| user login failed  | user login failure event     |
-| imap command       | user execution command event |
-| close conn         | client close event           |
-| exit               | client exit event            |
+| user login ok      | user login success           |
+| user login failed  | user login failure           |
+| imap command       | user execution command       |
+| close conn         | client close                 |
+| exit               | client exit                |
 
 
 # SMTP
@@ -144,22 +144,22 @@ List the parameter configuration and log message information supported by each p
 | Name     | Type         | Description                                           | Example value                                           |
 | -------- | ------------ | ----------------------------------------------------- | ------------------------------------------------------- |
 | accounts | string array | user accounts, each account format: username:password | ["admin:123455"]
-| appname  | string       | smtp server name string                               | "ESMTP "
+| appname  | string       | server name string                                    | "ESMTP "
 | auth     | bool         | need authentication to execute commands?              | false     
-| banner   | string       | smtp banner string                                    | "Postfix (Ubuntu)"  
-| hostname | string       | smtp hostname string                                  | "smtp.fapro.com"                                 
+| banner   | string       | banner string                                         | "Postfix (Ubuntu)"  
+| hostname | string       | hostname string                                       | "smtp.fapro.com"                                 
 | ssl      | bool         | need ssl to execute commands? default:false           | false    
-| timeout  | int          | smtp timeout value                                    | 3  
+| timeout  | int          | timeout value                                         | 3  
 
 
 ## log messages
 | Message Name       | Description                  |
 | -------------------| ---------------------------- |
 | new conn           | new connection incomming     |
-| login successfully | user login success event     |
-| login failed       | user login failure event     |
-| new mail           | user send mail event         |
-| close conn         | client close event           |
+| login successfully | user login success           |
+| login failed       | user login failure           |
+| new mail           | user send mail               |
+| close conn         | client close                 |
 
 
 # Telnet
@@ -175,8 +175,8 @@ List the parameter configuration and log message information supported by each p
 | Message Name       | Description                  |
 | -------------------| ---------------------------- |
 | new conn           | new connection incomming     |
-| login successfully | user login success event     |
-| ogin failed        | user login failure event     |
-| execute command    | user execution command even  |
-| close conn         | client close event           |
+| login successfully | user login success           |
+| login failed       | user login failure           |
+| execute command    | user execution command       |
+| close conn         | client close                 |
 
